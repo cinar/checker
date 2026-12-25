@@ -1,10 +1,10 @@
 module github.com/cinar/checker/v2/nfkc
 
-go 1.25.0
+go 1.26.0
 
 require (
 	github.com/cinar/checker/v2 v2.0.1
-	golang.org/x/text v0.41.0
+	golang.org/x/text v0.45.0
 )
 
 // Always build against the sibling checker module in this repository during
