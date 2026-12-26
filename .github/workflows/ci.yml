@@ -13,7 +13,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
 
     - name: Set up Go
       uses: actions/setup-go@v5
@@ -44,7 +44,7 @@ jobs:
       run:
         working-directory: gin
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
 
     - name: Set up Go
       uses: actions/setup-go@v5
@@ -70,7 +70,7 @@ jobs:
       run:
         working-directory: echo
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
 
     - name: Set up Go
       uses: actions/setup-go@v5
@@ -96,7 +96,7 @@ jobs:
       run:
         working-directory: nethttp
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
 
     - name: Set up Go
       uses: actions/setup-go@v5
@@ -122,7 +122,7 @@ jobs:
       run:
         working-directory: fiber
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
 
     - name: Set up Go
       uses: actions/setup-go@v5
@@ -148,7 +148,7 @@ jobs:
       run:
         working-directory: nfkc
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
 
     - name: Set up Go
       uses: actions/setup-go@v5
@@ -174,7 +174,7 @@ jobs:
       run:
         working-directory: checkerlint
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
 
     - name: Set up Go
       uses: actions/setup-go@v5
@@ -200,7 +200,7 @@ jobs:
       run:
         working-directory: checkergen
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
 
     - name: Set up Go
       uses: actions/setup-go@v5
@@ -226,7 +226,7 @@ jobs:
       run:
         working-directory: cli
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
 
     - name: Set up Go
       uses: actions/setup-go@v5
